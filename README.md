@@ -2,7 +2,7 @@
 
 # Hi, I'm Muhammad Alvin Faa'iz 👋
 
-**Informatics Undergraduate Student · UI/UX Design & Digital Product Enthusiast**
+**Informatics Undergraduate Student · UI/UX Design & Artificial intelligence Enthusiast**
 
 Merancang antarmuka dan alur pengguna untuk produk digital di bidang pendidikan, kesehatan, dan sosial-lingkungan.
 
